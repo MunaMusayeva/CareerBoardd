@@ -1,0 +1,6 @@
+@CareerBoardd_HostAddress = http://localhost:5233
+
+GET {{CareerBoardd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
